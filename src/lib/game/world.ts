@@ -78,6 +78,7 @@ export const AREAS: Area[] = [
   { id: "d4", name: "板金の村", topic: "板厚の見た目と物差し", track: "dsn", x: 113, y: 69, site: "village", boss: "ペラペラ外板", look: { base: "#3fae96", kind: "plain", crown: true }, questions: 10, pass: 7, howTo: drill10, xp: 300, gold: 200 },
   { id: "d5", name: "ねじの塔", topic: "M4〜M14 の寸法・強度区分・トルク", track: "dsn", x: 121, y: 70, site: "tower", boss: "かじりボルト", look: { base: "#5fe0c4", kind: "hammer", crown: true }, questions: 10, pass: 7, howTo: drill10, xp: 400, gold: 300 },
   { id: "d6", name: "品質の市場", topic: "工程能力・QC七つ道具", track: "dsn", x: 130, y: 72, site: "market", boss: "3σの番人", look: { base: "#49c2a8", kind: "mushroom", crown: true }, questions: 10, pass: 7, howTo: "パレート・魚の骨・Cpk の使い分けを問う。10問で7問以上", xp: 400, gold: 300 },
+  { id: "d7", name: "からくりの都", topic: "CAE自動化×AIエージェント", track: "dsn", x: 121, y: 63, site: "city", boss: "勝手に回す自動人形", look: { base: "#3fae96", kind: "golem", crown: true }, questions: 10, pass: 7, howTo: "人に残る判断・V&Vの重さ・AIの癖を問う。10問で7問以上", xp: 400, gold: 300 },
 ];
 
 /** G検定大陸の街道（地図に描く道の順） */

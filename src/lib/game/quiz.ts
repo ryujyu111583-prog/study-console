@@ -7,6 +7,7 @@ import d3 from "@/data/quiz/d3.json";
 import d4 from "@/data/quiz/d4.json";
 import d5 from "@/data/quiz/d5.json";
 import d6 from "@/data/quiz/d6.json";
+import d7 from "@/data/quiz/d7.json";
 import g1 from "@/data/quiz/g1.json";
 import g2 from "@/data/quiz/g2.json";
 import g3 from "@/data/quiz/g3.json";
@@ -47,7 +48,7 @@ export type Question = {
   note: string;
 };
 
-export const BANK: Record<string, Question[]> = { g1, g2, g3, g4, g5, g6, g7, g8, g9, s1, s2, s3, s4, i1, i2, i3, i4, i5, i6, d1, d2, d3, d4, d5, d6 };
+export const BANK: Record<string, Question[]> = { g1, g2, g3, g4, g5, g6, g7, g8, g9, s1, s2, s3, s4, i1, i2, i3, i4, i5, i6, d1, d2, d3, d4, d5, d6, d7 };
 
 /** 限定語の試練場の問題。〔〕で囲んだ語が限定語。cat は出題の分類（TRIAL_CAT） */
 export type TrialQuestion = Question & { cat: TrialCat; axis?: string };

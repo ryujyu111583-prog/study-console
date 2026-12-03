@@ -9,6 +9,9 @@ const ASPECT_K: Visual = { url: "https://claude.ai/artifact/WohhQFvRX1YWaNyA7EJw
 
 const QC7: Visual = { url: "https://claude.ai/artifact/78BzSBwZ15AFQyzThhJgj5", label: "QC七つ道具 図解" };
 
+/** からくりの都（d7）は、地方の問題すべてがこの1枚のまとめから出ている */
+const CAE_AUTO: Visual = { url: "https://claude.ai/artifact/SxK1qMHJjukDhhV5nhSrJB", label: "CAE自動化×AIエージェント まとめ" };
+
 const VISUALS: Record<string, Visual> = {
   "d1-15": ASPECT_K,
   "d1-26": ASPECT_K,
@@ -26,4 +29,4 @@ const VISUALS: Record<string, Visual> = {
   "d6-24": QC7,
 };
 
-export const visualFor = (id: string) => VISUALS[id];
+export const visualFor = (id: string): Visual | undefined => VISUALS[id] ?? (id.startsWith("d7-") ? CAE_AUTO : undefined);
